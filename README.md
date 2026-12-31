@@ -37,7 +37,15 @@ sudo apt update
 sudo apt install v2term
 ```
 
-也可下载 `.deb` 后用 `sudo apt install ./文件名.deb` 安装。Windows 解压后运行 `v2term.exe`，建议使用 Windows Terminal；WinGet 已[提交社区审核](https://github.com/microsoft/winget-pkgs/pull/477313)，收录后可从默认源安装。
+也可下载 `.deb` 后用 `sudo apt install ./文件名.deb` 安装。
+
+Windows 用户可通过 WinGet 安装，建议使用 Windows Terminal。
+
+```powershell
+winget install --id synrise25.v2term --exact --source winget
+```
+
+安装后重新打开终端，运行 `v2term`。如果下载的是 ZIP 包，解压后直接运行 `v2term.exe`。
 
 也可以在源码目录构建：
 
