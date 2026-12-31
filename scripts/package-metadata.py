@@ -74,6 +74,7 @@ def generate(tag, directory):
         f"LicenseUrl: {repository}/blob/{tag}/LICENSE",
         "ShortDescription: V2EX 终端客户端",
         f"PackageUrl: {repository}",
+        f"PrivacyUrl: {repository}/blob/main/PRIVACY.md",
         "ManifestType: defaultLocale",
         "ManifestVersion: 1.28.0",
         "",

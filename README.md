@@ -91,7 +91,7 @@ V2TERM_COOKIE='name=value; name2=value2' ./v2term
 
 `config set` 持久保存，命令行参数只对本次运行生效。Linux 下配置默认位于 `~/.config/v2term/config.json`；阅读进度单独保存在 `~/.local/state/v2term/state.json`，记录当前页面、滚动位置、导航历史和草稿，正常退出时更新。
 
-登录、图片兼容性和完整配置见 [使用指南](docs/usage.md)，开发与测试见 [贡献指南](CONTRIBUTING.md)。
+登录、图片兼容性和完整配置见 [使用指南](docs/usage.md)。数据的使用和清理方法见 [隐私政策](PRIVACY.md)，开发与测试见 [贡献指南](CONTRIBUTING.md)。
 
 ## 使用边界
 
